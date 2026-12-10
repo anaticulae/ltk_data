@@ -24,8 +24,11 @@ def make_private(path):
     """
     root = pathlib.Path(path)
     for item in root.rglob("*"):
-        utilo.debug(item)
-        os.chmod(item, os.stat(item).st_mode & ~0o022)
+        try:
+            os.chmod(item, os.stat(item).st_mode & ~0o022)
+            utilo.debug(item)
+        except PermissionError:
+            utilo.error(f'PermissionError: {item}')
 
 
 def update_env(path):
