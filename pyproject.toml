@@ -14,7 +14,7 @@ authors = [
     { name = "Helmut Konrad Schewe", email = "helmutus@outlook.com" },
 ]
 dependencies = [
-    "utilo>=2.112.1,<3.0.0",
+    "utilo>=2.113.0,<3.0.0",
     "nltk>=3.10.4,<4.0.0",
 ]
 keywords = []
@@ -34,7 +34,7 @@ content-type = "text/markdown"
 
 [project.optional-dependencies]
 dev = [
-    "utilotest>=1.1.1,<2.0.0",
+    "utilotest>=1.2.0,<2.0.0",
 ]
 
 [project.urls]
@@ -89,6 +89,13 @@ include = [
     "ltk_data.data.taggers.maxent_treebank_pos_tagger.PY3",
     "ltk_data.data.tokenizers.punkt",
     "ltk_data.data.tokenizers.punkt.PY3",
+    "ltk_data.data.tokenizers.punkt_tab",
+    "ltk_data.data.tokenizers.punkt_tab.english",
+    "ltk_data.data.tokenizers.punkt_tab.french",
+    "ltk_data.data.tokenizers.punkt_tab.german",
+    "ltk_data.data.tokenizers.punkt_tab.greek",
+    "ltk_data.data.tokenizers.punkt_tab.italian",
+    "ltk_data.data.tokenizers.punkt_tab.spanish",
 ]
 exclude = [
     "tests*",
