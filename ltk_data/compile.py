@@ -7,6 +7,8 @@
 # be prosecuted under federal law. Its content is company confidential.
 # =============================================================================
 
+import functools
+
 import utilo
 
 import ltk_data
@@ -34,3 +36,35 @@ def todo(update: bool = False):
         if not update and utilo.exists(ltk_data.picklepath(item)):
             continue
         yield item
+
+
+class LazyNames:
+    """\
+    >>> 'Fahrendholz' in ltk_data.NAME_FAMILY
+    True
+    >>> len(ltk_data.NAME_FAMILY)
+    18
+    """
+
+    # TODO: USE UTILO CODE?
+    def __init__(self, filename):
+        self.filename = filename
+
+    @functools.cached_property
+    def data(self):
+        return ltk_data.load_dict(self.filename)
+
+    def __getattr__(self, name):
+        return getattr(self.data, name)
+
+    def __iter__(self):
+        return iter(self.data)
+
+    def __len__(self):
+        return len(self.data)
+
+    # def __getitem__(self, index):
+    #     return self.data[index]
+
+    def __contains__(self, item):
+        return item in self.data
