@@ -33,7 +33,7 @@ def update_env(path):
     seperator = os.pathsep
     before = os.environ.get('NLTK_DATA', '')
     if path in before:
-        utilo.error(f'path {path} already in os.env[NLTK_DATA]')
+        utilo.debug(f'path {path} already in os.env[NLTK_DATA]')
         return
     if before:
         before += seperator
