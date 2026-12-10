@@ -1,6 +1,40 @@
 # CHANGELOG
 
 
+## v1.2.7 (2026-12-10)
+
+### Bug Fixes
+
+- **env**: Do not fail on permissions error
+  ([`cd07ba7`](https://github.com/anaticulae/ltk_data/commit/cd07ba7187364485343cd4c9709787aba2f19c02))
+
+- **env**: Do not treat double path adding as error
+  ([`0438cf0`](https://github.com/anaticulae/ltk_data/commit/0438cf0a26c8b334d01a5678dcfa7d607077a0de))
+
+### Chores
+
+- **docker**: Add ignore to improve speed
+  ([`43e9414`](https://github.com/anaticulae/ltk_data/commit/43e9414c100f422a5aed81a39424597c137c73f5))
+
+- **docker**: Copy missing files
+  ([`1b346e7`](https://github.com/anaticulae/ltk_data/commit/1b346e7b068a0050ea70df4fc5023aec9d54f5e7))
+
+- **docker**: Upgrade docker base images
+  ([`5128888`](https://github.com/anaticulae/ltk_data/commit/5128888b64d293bf7a86cb0c2e397caba5fb0cd4))
+
+- **github**: Make docker build more safe
+  ([`760a3bd`](https://github.com/anaticulae/ltk_data/commit/760a3bd844413ee1a58dea517e791c134b75748d))
+
+- **make**: Adjust working directory
+  ([`5b4ebf6`](https://github.com/anaticulae/ltk_data/commit/5b4ebf69332e0cece469fda3f0d10f9cc54f3b45))
+
+- **pyproject**: Add missing resources
+  ([`196a890`](https://github.com/anaticulae/ltk_data/commit/196a890620120564e4a78f35769c660507b36029))
+
+- **requirements**: Upgrade pyproject.toml
+  ([`ddc4f7d`](https://github.com/anaticulae/ltk_data/commit/ddc4f7d07bcb7b315ab7ed03f197193aac90f322))
+
+
 ## v1.2.6 (2026-11-07)
 
 ### Bug Fixes
