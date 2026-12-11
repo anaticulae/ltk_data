@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v1.3.0 (2026-12-11)
+
+### Features
+
+- **compile**: Do not use pickle
+  ([`41fe9b6`](https://github.com/anaticulae/ltk_data/commit/41fe9b6e3dacae04e94d5def718155243e41629a))
+
+
 ## v1.2.7 (2026-12-10)
 
 ### Bug Fixes
