@@ -23,9 +23,11 @@ from ltk_data.data.corpora import *  # isort:skip
 from ltk_data.utils import pickler  # isort:skip
 from ltk_data.utils import load_pickle  # isort:skip
 from ltk_data.utils import picklepath  # isort:skip
+from ltk_data.utils import load_dict  # isort:skip
 from ltk_data.path import add_nltk_path  # isort:skip
 from ltk_data.__env__ import make_private
 from ltk_data.__env__ import update_env
+from ltk_data.compile import LazyNames
 from ltk_data.compile import compile_names
 
 # nltk requires env setup before first import
@@ -42,8 +44,6 @@ NAMES_FAMILY = utilo.join(NAMES, 'family')
 NAMES_FEMALE = utilo.join(NAMES, 'female')
 NAMES_MALE = utilo.join(NAMES, 'male')
 
-compile_names(update=False)
-
-NAME_FAMILY = load_pickle(NAMES_FAMILY)
-NAME_FEMALE = load_pickle(NAMES_FEMALE)
-NAME_MALE = load_pickle(NAMES_MALE)
+NAME_FAMILY = LazyNames(NAMES_FAMILY)
+NAME_FEMALE = LazyNames(NAMES_FEMALE)
+NAME_MALE = LazyNames(NAMES_MALE)
