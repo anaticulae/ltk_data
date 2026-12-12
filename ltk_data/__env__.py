@@ -59,5 +59,5 @@ def disable_nltk_check():
 
 
 disable_nltk_check()
-make_private(ROOT)
+make_private(DATA)
 update_env(DATA)
