@@ -33,13 +33,12 @@ def make_private(path):
 
 def update_env(path):
     utilo.exists_assert(path)
-    seperator = os.pathsep
     before = os.environ.get('NLTK_DATA', '')
     if path in before:
         utilo.debug(f'path {path} already in os.env[NLTK_DATA]')
         return
     if before:
-        before += seperator
+        before += os.pathsep
     current = f'{before}{path}'
     os.environ['NLTK_DATA'] = current
 
@@ -60,5 +59,5 @@ def disable_nltk_check():
 
 
 disable_nltk_check()
-make_private(ROOT)
+make_private(DATA)
 update_env(DATA)
