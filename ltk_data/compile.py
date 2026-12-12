@@ -44,6 +44,8 @@ class LazyNames:
     True
     >>> len(ltk_data.NAME_FAMILY)
     18
+    >>> 2 in LazyNames(__file__) | {1, 2, 3}
+    True
     """
 
     # TODO: USE UTILO CODE?
@@ -62,6 +64,9 @@ class LazyNames:
 
     def __len__(self):
         return len(self.data)
+
+    def __or__(self, data):
+        return self.data | data
 
     # def __getitem__(self, index):
     #     return self.data[index]
