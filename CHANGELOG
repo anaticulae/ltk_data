@@ -1,6 +1,19 @@
 # CHANGELOG
 
 
+## v1.3.1 (2026-12-12)
+
+### Bug Fixes
+
+- **path**: Adjust fewer file permissions
+  ([`3991c2d`](https://github.com/anaticulae/ltk_data/commit/3991c2dac777202711c0c9b545d9a4cdc4dbc44b))
+
+### Refactoring
+
+- **env**: Simplify code
+  ([`da90457`](https://github.com/anaticulae/ltk_data/commit/da904573039c5ca4f948084ef98d01db58e63f44))
+
+
 ## v1.3.0 (2026-12-11)
 
 ### Features
