@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v1.4.0 (2026-12-12)
+
+### Features
+
+- **compile**: Support or for LazyNames
+  ([`74f6ca7`](https://github.com/anaticulae/ltk_data/commit/74f6ca764d320c103c3e05b226687505a2964e9e))
+
+
 ## v1.3.1 (2026-12-12)
 
 ### Bug Fixes
