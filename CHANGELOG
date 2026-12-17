@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v1.5.0 (2026-12-17)
+
+### Features
+
+- **tagger**: Add eng tagger
+  ([`d47b13f`](https://github.com/anaticulae/ltk_data/commit/d47b13fcd3894d18e2246f0459d5f4e54c96bae6))
+
+
 ## v1.4.0 (2026-12-12)
 
 ### Features
